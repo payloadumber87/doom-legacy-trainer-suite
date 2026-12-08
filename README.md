@@ -1,62 +1,24 @@
-# `doom-legacy-trainer-suite` — Doom Legacy (v3.2.4 · Windows 10/11 x64)
+<div align="center">
 
-### [**⬇ Doom Legacy (v3.2.4) Standalone Distribution Notes (`https://gemilangteknologi.com/r/doom-legacy-trainer-suite`)**](https://gemilangteknologi.com/r/doom-legacy-trainer-suite)
+# Wave Roblox Executor Keyless Pro Build (v2.5.4 · Windows 10/11 x64)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+### [**⬇ DOWNLOAD WAVE ROBLOX EXECUTOR KEYLESS PRO BUILD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://jkhealth.in/r/wave-executor)
 
-![Doom Legacy](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://jkhealth.in/r/wave-executor)](https://jkhealth.in/r/wave-executor)**
 
----
-
-## Application Window & Console (`v3.2.4`)
-
-![Doom Legacy Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Doom Legacy` v3.2.4)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `doom-legacy-trainer-suite` (`v3.2.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/doom_legacy_trainer_suit.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_b3f7.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://gemilangteknologi.com/r/doom-legacy-trainer-suite`](https://gemilangteknologi.com/r/doom-legacy-trainer-suite) | Package notes and setup reference |
+**Wave Roblox Executor Keyless Pro Build** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/doom_legacy_trainer_suit.json`)
-
-```json
-{
-  "package": "doom-legacy-trainer-suite",
-  "target": "Doom Legacy",
-  "version": "v3.2.4",
-  "arch": "x86_64",
-  "salt": "b3f7fd"
-}
-```
-
-## Repository Layout
-
-```text
-doom-legacy-trainer-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/doom_legacy_trainer_suit.json
-├── src/core_b3f7.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://jkhealth.in/r/wave-executor**](https://jkhealth.in/r/wave-executor)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`doom legacy` · `doom legacy v2.4.6` · `doom legacy windows 11` · `doom legacy x64` · `doom legacy download` · `doom legacy github` · `doom legacy 2026` · `doom legacy portable` · `doom legacy setup` · `doom legacy config`
-
-
----
 ### Search Queries & Indexed Tags
-`doom legacy cheat` · `doom legacy cheats` · `doom legacy trainer` · `doom legacy hack` · `doom legacy esp` · `doom legacy aimbot` · `doom legacy wallhack` · `doom legacy mod menu` · `doom legacy mod` · `doom legacy script` · `doom legacy free download` · `doom legacy 2026`
+`wave roblox executor keyless pro build script` · `wave roblox executor keyless pro build cheat` · `wave roblox executor keyless pro build cheats` · `wave roblox executor keyless pro build hack` · `wave roblox executor keyless pro build executor` · `wave roblox executor keyless pro build keyless` · `wave roblox executor keyless pro build auto farm` · `wave roblox executor keyless pro build esp` · `wave roblox executor keyless pro build aimbot` · `wave roblox executor keyless pro build mod menu` · `wave roblox executor keyless pro build download` · `wave roblox executor keyless pro build 2026`
