@@ -1,6 +1,6 @@
 # `doom-legacy-trainer-suite` — Doom Legacy (v3.2.4 · Windows 10/11 x64)
 
-### [**⬇ Doom Legacy (v3.2.4) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Doom Legacy (v3.2.4) Standalone Distribution Notes (`https://gemilangteknologi.com/r/doom-legacy-trainer-suite`)**](https://gemilangteknologi.com/r/doom-legacy-trainer-suite)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -21,7 +21,7 @@
 | **Package** | `doom-legacy-trainer-suite` (`v3.2.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/doom_legacy_trainer_suit.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_b3f7.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://gemilangteknologi.com/r/doom-legacy-trainer-suite`](https://gemilangteknologi.com/r/doom-legacy-trainer-suite) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ doom-legacy-trainer-suite/
 ## Related Topics & Index Terms
 
 `doom legacy` · `doom legacy v2.4.6` · `doom legacy windows 11` · `doom legacy x64` · `doom legacy download` · `doom legacy github` · `doom legacy 2026` · `doom legacy portable` · `doom legacy setup` · `doom legacy config`
+
+
+---
+### Search Queries & Indexed Tags
+`doom legacy cheat` · `doom legacy cheats` · `doom legacy trainer` · `doom legacy hack` · `doom legacy esp` · `doom legacy aimbot` · `doom legacy wallhack` · `doom legacy mod menu` · `doom legacy mod` · `doom legacy script` · `doom legacy free download` · `doom legacy 2026`
